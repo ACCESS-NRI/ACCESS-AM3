@@ -22,7 +22,7 @@ spack:
       - '@13.8'
       - model="vn13p8-am"
       - jules_ref="2026.08.002"
-      - um_ref="AM3-remove-nxny-grid-limits"
+      - um_ref="3020561724ca50d68c305bd4b3a5b51e4ebbf0ba"
       - ukca_ref="AM3-2026.08.000"
       - shumlib_ref=2026.07.0
       - platform_config_dir="nci-x86-ifort"

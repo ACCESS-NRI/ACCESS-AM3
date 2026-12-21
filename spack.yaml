@@ -9,10 +9,12 @@ spack:
   - _version: [2026.08.002]
   # _spack-version and _custom-scopes inform the branch of spack to use, and custom scopes if applicable, respectively
   - _spack-version: ['1.1']
-  - _custom-scopes: [ukmo-restricted-scope]
   # Release database provenance information - packages for inclusion into the database, and packages just for injection into the modules
   - _provenance: [um]
-  - _injection: []
+  - _hpcs: [Gadi]
+  include:
+  - path: $spack_root/../spack-config/custom/cd/$spack_short_version/$DEPLOYMENT_TARGET/ukmo-restricted-scope
+    optional: true
   specs:
   - access-am3
   packages:
@@ -73,8 +75,18 @@ spack:
   view: true
   concretizer:
     unify: true
+  modules:
+    default:
+      tcl:
+        include:
+        - access-am3
+        - um
   repos:
     access_spack_packages:
       git: https://github.com/ACCESS-NRI/access-spack-packages.git
       tag: 2026.09.001
       destination: $env/package-repos/access-spack-packages
+    builtin:
+      git: https://github.com/ACCESS-NRI/upstream-spack-packages.git
+      tag: 2026.12.10
+      destination: $env/package-repos/spack-packages

@@ -22,7 +22,7 @@ spack:
       - '@13.8'
       - model="vn13p8-am"
       - jules_ref="2026.12.000"
-      - um_ref="2026.12.000"
+      - um_ref="6e9f0792f407402da6e26b83808c6e9af39f3f6a"
       - ukca_ref="2026.12.000"
       - shumlib_ref=2026.07.0
       - platform_config_dir="nci-x86-oneapi"

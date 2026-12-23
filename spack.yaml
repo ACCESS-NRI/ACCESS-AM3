@@ -21,9 +21,9 @@ spack:
       require:
       - '@13.8'
       - model="vn13p8-am"
-      - jules_ref="2026.08.002"
-      - um_ref="2026.10.000"
-      - ukca_ref="AM3-2026.08.000"
+      - jules_ref="2026.12.000"
+      - um_ref="2026.12.000"
+      - ukca_ref="2026.12.000"
       - shumlib_ref=2026.07.0
       - platform_config_dir="nci-x86-oneapi"
       - +cable
